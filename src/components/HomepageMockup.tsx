@@ -172,10 +172,21 @@ export default function HomepageMockup({ onNavigate }: Props) {
     <div style={{ background: CREAM, color: INK }}>
       {/* Hero */}
       <section className="relative overflow-hidden" style={{ background: NAVY }}>
+        <video
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="metadata"
+          poster="/hero-poster.jpg"
+          src="/hero-loop.mp4"
+          aria-label="Branded residences on the Abu Dhabi waterfront at dusk"
+          className="absolute inset-0 h-full w-full object-cover motion-reduce:hidden"
+        />
         <img
           src="/hero-poster.jpg"
           alt="Branded residences on Al Maryah Island, Abu Dhabi waterfront"
-          className="absolute inset-0 h-full w-full object-cover"
+          className="absolute inset-0 hidden h-full w-full object-cover motion-reduce:block"
         />
         <div
           className="absolute inset-0"

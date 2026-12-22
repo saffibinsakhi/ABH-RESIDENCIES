@@ -389,7 +389,7 @@ export default function HomepageMockup({ onNavigate }: Props) {
       {/* Advisory desk / founder */}
       <section className="bg-white">
         <div className="mx-auto grid max-w-7xl lg:grid-cols-2 gap-10 lg:gap-16 items-center px-6 lg:px-10 py-20">
-          <img src="/pranav-portrait.png" alt="Pranav Chaudhary, Founder of AD Residences in Abu Dhabi" className="h-[420px] lg:h-[520px] w-full object-cover object-top" loading="lazy" />
+          <img src="/pranav-portrait.png" alt="Pranav Chaudhary, Founder of AD Residences in Abu Dhabi" className="mx-auto aspect-[3/4] w-full max-w-[480px] object-cover object-top" loading="lazy" />
           <div>
             <Kicker>The Advisory Desk</Kicker>
             <h2 className="font-serif font-normal text-3xl sm:text-[44px] leading-tight mt-4">

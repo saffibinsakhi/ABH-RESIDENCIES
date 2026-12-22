@@ -175,18 +175,7 @@ export default function HomepageMockup({ onNavigate }: Props) {
         <img
           src="/hero-poster.jpg"
           alt="Branded residences on Al Maryah Island, Abu Dhabi waterfront"
-          className="absolute inset-0 hidden h-full w-full object-cover motion-reduce:block"
-        />
-        <video
-          autoPlay
-          muted
-          loop
-          playsInline
-          preload="metadata"
-          poster="/hero-poster.jpg"
-          src="/hero-loop.mp4"
-          aria-hidden="true"
-          className="absolute inset-0 h-full w-full object-cover motion-reduce:hidden"
+          className="absolute inset-0 h-full w-full object-cover"
         />
         <div
           className="absolute inset-0"

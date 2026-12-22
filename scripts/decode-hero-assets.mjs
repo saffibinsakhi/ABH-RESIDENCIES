@@ -1,13 +1,12 @@
-// Decodes hero video/poster from base64 text assets into public/ before the Vite build.
+// Decodes the static hero poster from a base64 text asset into public/ before the Vite build.
 // The GitHub connector used for this preview branch only pushes UTF-8 text, so the
-// binary hero assets are stored as .b64 and materialised here at build time.
+// binary hero poster is stored as .b64 and materialised here at build time.
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const jobs = [
-  ["assets/hero/hero-loop.mp4.b64", "public/hero-loop.mp4"],
   ["assets/hero/hero-poster.jpg.b64", "public/hero-poster.jpg"],
 ];
 for (const [from, to] of jobs) {

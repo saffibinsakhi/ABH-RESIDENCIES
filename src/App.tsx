@@ -713,7 +713,7 @@ export default function App() {
               <div className="absolute inset-0 bg-gradient-to-t from-black/65 via-black/10 to-transparent" />
 
               {/* Jumeirah logo — centered, uses mix-blend-mode to drop the black bg */}
-              <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
+              <div className="absolute inset-0 flex items-start pt-20 sm:items-center sm:pt-0 justify-center pointer-events-none">
                 <img
                   src="/jumeirah-logo.png"
                   alt="Jumeirah Residences Al Maryah Island"
@@ -809,299 +809,151 @@ export default function App() {
               </div>
             </section>
 
-                        <section className="bg-white py-10 border-b border-[#EAE6DF]">
-              <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-sm leading-relaxed text-gray-600 font-light space-y-3">
-                <p>Buyers comparing branded off-plan homes near ADGM can review <a href="/jumeirah-residences-al-maryah-island" onClick={(e) => { e.preventDefault(); navigate("/jumeirah-residences-al-maryah-island"); }} className="text-[#1C2B4A] font-semibold hover:text-[#C9A96E]">Jumeirah Residences Al Maryah Island</a> for Emirates Developments apartments and penthouses, or <a href="/projects/w-residences-al-maryah-island" onClick={(e) => { e.preventDefault(); navigate("/projects/w-residences-al-maryah-island"); }} className="text-[#1C2B4A] font-semibold hover:text-[#C9A96E]">W Residences Al Maryah Island</a> for Taraf and W Hotels branded homes.</p>
-                <p>For a completed building with resale availability, see <a href="/projects/al-maryah-vista" onClick={(e) => { e.preventDefault(); navigate("/projects/al-maryah-vista"); }} className="text-[#1C2B4A] font-semibold hover:text-[#C9A96E]">ready apartments at Al Maryah Vista</a>, and for the off-plan second phase compare <a href="/projects/al-maryah-vista-2" onClick={(e) => { e.preventDefault(); navigate("/projects/al-maryah-vista-2"); }} className="text-[#1C2B4A] font-semibold hover:text-[#C9A96E]">Al Maryah Vista 2 off-plan homes</a> by Reportage Properties.</p>
+            {/* Trust strip: Dubai RERA framing, working office, reviews */}
+            <section className="bg-white border-b border-[#EAE6DF]">
+              <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div className="border-l-[3px] border-[#C9A96E] pl-5">
+                  <h2 className="text-[10px] font-bold tracking-[0.3em] uppercase text-[#8a7a5c]">Dubai Broker Registration</h2>
+                  <p className="mt-2 font-serif text-xl text-[#1C2B4A]">RERA Registered Broker</p>
+                  <p className="mt-1 text-xs text-gray-500">Livrichy Real Estate Brokerage L.L.C (Branch)</p>
+                </div>
+                <div className="border-l-[3px] border-[#C9A96E] pl-5">
+                  <h2 className="text-[10px] font-bold tracking-[0.3em] uppercase text-[#8a7a5c]">Working Office</h2>
+                  <p className="mt-2 font-serif text-xl text-[#1C2B4A]">Tamouh Tower, Al Reem Island</p>
+                  <p className="mt-1 text-xs text-gray-500">Abu Dhabi</p>
+                </div>
+                <div className="border-l-[3px] border-[#C9A96E] pl-5">
+                  <h2 className="text-[10px] font-bold tracking-[0.3em] uppercase text-[#8a7a5c]">Client Reviews</h2>
+                  <p className="mt-2 font-serif text-xl text-[#1C2B4A]">5-Star Google Reviews</p>
+                  <p className="mt-1 text-xs text-gray-500">From clients of Pranav Chaudhary</p>
+                </div>
+                <div className="border-l-[3px] border-[#C9A96E] pl-5">
+                  <h2 className="text-[10px] font-bold tracking-[0.3em] uppercase text-[#8a7a5c]">Advisory First</h2>
+                  <p className="mt-2 font-serif text-xl text-[#1C2B4A]">Compare Before You Enquire</p>
+                  <p className="mt-1 text-xs text-gray-500">Prices, payment plans and handover dates</p>
+                </div>
               </div>
             </section>
 
-{/* 3. Featured Marquee Projects (Jumeirah Residences + Al Maryah Island) */}
+            {/* Four Al Maryah project cards */}
             <section className="py-20 bg-white">
               <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div className="text-center mb-16 space-y-3">
-                  <span className="text-[#C9A96E] text-xs font-semibold tracking-[0.4em] uppercase block">FLAGSHIP MASTER ARCHITECTURES</span>
-                  <h2 className="font-serif text-3xl sm:text-5xl font-light text-[#1A1A1A] tracking-tight">Branded and Ready Homes for Sale on Al Maryah Island</h2>
-                  <p className="text-xs sm:text-sm text-gray-500 max-w-lg mx-auto leading-relaxed font-light">
-                    An inside view of the target properties positioning capital yields, sovereign legal protections and Golden Residences for buyers.
-                  </p>
+                <div className="text-center mb-14 space-y-3">
+                  <span className="text-[#C9A96E] text-xs font-semibold tracking-[0.4em] uppercase block">Al Maryah Island Focus</span>
+                  <h2 className="font-serif text-3xl sm:text-5xl font-light text-[#1A1A1A] tracking-tight">Four Al Maryah Island Residences, Compared Clearly</h2>
+                  <p className="text-sm text-gray-500 max-w-2xl mx-auto leading-relaxed font-light">The four projects buyers ask us about most, each linked directly from the homepage with its price position, status and enquiry route.</p>
                 </div>
-
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
-                  {/* Card 1: Jumeirah Residences */}
-                  <div className="bg-[#F8F6F2]/30 border border-[#EAE6DF] flex flex-col justify-between overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-500 group">
-                    <div className="aspect-[16/10] bg-gray-100 overflow-hidden relative">
-                      <img 
-                        src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&auto=format&fit=crop&q=80" 
-                        alt="Jumeirah Residences Exterior tower views" 
-                        className="w-full h-full object-cover transform group-hover:scale-102 transition-transform duration-500"
-                        loading="lazy"
-                      />
-                      <div className="absolute top-4 left-4 z-10">
-                        <span className="bg-[#1C2B4A] text-white text-[9px] font-bold uppercase tracking-widest py-1 px-3">BRANDED SELECTION</span>
-                      </div>
-                    </div>
-                    <div className="p-6 sm:p-8 space-y-4">
-                      <h3 className="font-serif text-2xl font-light text-slate-900 leading-tight">Jumeirah Residences Abu Dhabi</h3>
-                      <p className="text-xs leading-relaxed text-gray-650 font-light font-sans">
-                        Luxury waterfront apartments and triplex penthouses on Al Maryah Island under absolute Jumeirah branded management. Request current availability.
-                      </p>
-                      <button 
-                        onClick={() => navigate("/properties/jumeirah-residences")}
-                        className="group flex items-center space-x-2 text-xs font-bold text-[#1A1A1A] tracking-widest uppercase hover:text-[#C9A96E] transition-colors"
-                      >
-                        <span>EXPLORE PROJECT SHEET</span>
-                        <ArrowRight size={14} className="text-[#C9A96E] group-hover:translate-x-1 transition-transform" />
-                      </button>
-                    </div>
-                  </div>
-
-                  {/* Card 2: Al Maryah Island */}
-                  <div className="bg-[#F8F6F2]/30 border border-[#EAE6DF] flex flex-col justify-between overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-500 group">
-                    <div className="aspect-[16/10] bg-gray-100 overflow-hidden relative">
-                      <img 
-                        src="https://images.unsplash.com/photo-1582407947304-fd86f028f716?w=800&auto=format&fit=crop&q=80" 
-                        alt="Al Maryah Island global freezone layout" 
-                        className="w-full h-full object-cover transform group-hover:scale-102 transition-transform duration-500"
-                        loading="lazy"
-                      />
-                      <div className="absolute top-4 left-4 z-10">
-                        <span className="bg-[#C9A96E] text-white text-[9px] font-bold uppercase tracking-widest py-1 px-3">ADGM FREEHOLD ZONE</span>
-                      </div>
-                    </div>
-                    <div className="p-6 sm:p-8 space-y-4">
-                      <h3 className="font-serif text-2xl font-light text-slate-900 leading-tight">Al Maryah Island Area Guide</h3>
-                      <p className="text-xs leading-relaxed text-gray-650 font-light font-sans">
-                        An analyst overview mapping out commercial density, ADGM structures, Rosewood hotels, Michelin-starred corridors, and capital yields.
-                      </p>
-                      <button 
-                        onClick={() => navigate("/properties/al-maryah-island")}
-                        className="group flex items-center space-x-2 text-xs font-bold text-[#1A1A1A] tracking-widest uppercase hover:text-[#C9A96E] transition-colors"
-                      >
-                        <span>EXPLORE CAPITAL MAP</span>
-                        <ArrowRight size={14} className="text-[#C9A96E] group-hover:translate-x-1 transition-transform" />
-                      </button>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </section>
-
-            {/* 4. Core Numbers Stat Strip */}
-            <section className="bg-[#1C2B4A] py-14 text-white border-b-4 border-[#C9A96E]">
-              <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
-                  <div className="text-center space-y-1">
-                    <div className="text-3xl sm:text-5xl font-light font-serif text-[#C9A96E]">500+</div>
-                    <div className="text-[9px] font-semibold text-gray-300 uppercase tracking-widest font-sans">Vetted Holdings</div>
-                  </div>
-                  <div className="text-center space-y-1">
-                    <div className="text-3xl sm:text-5xl font-light font-serif text-[#C9A96E]">AED 2B+</div>
-                    <div className="text-[9px] font-semibold text-gray-300 uppercase tracking-widest font-sans">Sovereign Transactions</div>
-                  </div>
-                  <div className="text-center space-y-1">
-                    <div className="text-3xl sm:text-5xl font-light font-serif text-[#C9A96E]">98%</div>
-                    <div className="text-[9px] font-semibold text-gray-300 uppercase tracking-widest font-sans">Referral Rate</div>
-                  </div>
-                  <div className="text-center space-y-1">
-                    <div className="text-3xl sm:text-5xl font-light font-serif text-[#C9A96E]">12+ Yrs</div>
-                    <div className="text-[9px] font-semibold text-gray-300 uppercase tracking-widest font-sans">Accredited Advisory</div>
-                  </div>
-                </div>
-              </div>
-            </section>
-
-            {/* 4b. Project Video Section */}
-            <section className="py-20 bg-white border-b border-[#EAE6DF]">
-              <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div className="text-center mb-10 space-y-3">
-                  <span className="text-xs font-semibold text-[#C9A96E] tracking-[0.4em] uppercase block">EXCLUSIVE DEVELOPMENT PREVIEW</span>
-                  <h2 className="font-serif text-2xl sm:text-4xl font-light text-[#1A1A1A]">Jumeirah Residences — Al Maryah Island</h2>
-                  <p className="text-xs sm:text-sm text-gray-500 font-light max-w-lg mx-auto leading-relaxed">
-                    An aerial and architectural walkthrough of Abu Dhabi's most anticipated branded residence launch.
-                  </p>
-                </div>
-                <div className="border border-[#EAE6DF] overflow-hidden shadow-xl">
-                  <video
-                    controls
-                    playsInline
-                    poster="/jumeirah-hero.png"
-                    className="w-full aspect-video bg-black"
-                  >
-                    <source src="/hero-bg.mp4" type="video/mp4" />
-                  </video>
-                </div>
-                <div className="flex justify-center mt-8">
-                  <button
-                    onClick={() => navigate("/properties/jumeirah-residences")}
-                    className="bg-[#1C2B4A] hover:bg-[#131E33] text-white text-[10px] font-bold tracking-widest uppercase px-8 py-3.5 transition-colors cursor-pointer"
-                  >
-                    VIEW FULL PROJECT DETAILS →
-                  </button>
-                </div>
-              </div>
-            </section>
-
-            {/* 5. 3 Top Curated Properties Selection */}
-            <section className="py-20 bg-[#F8F6F2]/30">
-              <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div className="flex flex-col md:flex-row md:items-end justify-between mb-12">
-                  <div>
-                    <span className="text-xs font-semibold text-[#C9A96E] tracking-[0.4em] uppercase block mb-2">CURATED SELECTIONS</span>
-                    <h2 className="font-serif text-3xl sm:text-5xl font-light text-slate-850">Al Maryah Island Residences: Ready and Off-Plan Homes</h2>
-                  </div>
-                  <button 
-                    onClick={() => navigate("/buy")}
-                    className="text-xs font-bold tracking-widest uppercase text-[#1C2B4A] hover:text-[#C9A96E] border-b border-[#C9A96E] pb-0.5 mt-4 md:mt-0 select-none cursor-pointer"
-                  >
-                    VIEW ENTIRE CATALOG ({allProperties.length} units) →
-                  </button>
-                </div>
-
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-                  {allProperties.slice(0, 3).map((property) => (
-                    <article 
-                      key={property.id}
-                      onClick={() => handleTargetSelectionFromPage(property.id)}
-                      className="bg-white border border-[#EAE6DF] hover:shadow-xl transition-shadow duration-300 cursor-pointer flex flex-col justify-between group"
-                    >
-                      <div className="aspect-[4/3] bg-gray-50 overflow-hidden relative">
-                        <img 
-                          src={property.image} 
-                          alt={property.name}
-                          className="w-full h-full object-cover transform group-hover:scale-102 transition-transform duration-500"
-                        />
-                        <div className="absolute top-4 left-4 z-10">
-                          <span className="bg-[#C9A96E] text-white text-[9px] font-bold uppercase tracking-widest py-1 px-2.5 shadow-sm">
-                            {property.badge}
-                          </span>
-                        </div>
-                      </div>
-
-                      <div className="p-6 space-y-4">
-                        <div className="flex items-center space-x-1.5 text-[9px] font-bold text-gray-500 font-sans uppercase tracking-widest">
-                          <MapPin size={10} className="text-[#C9A96E]" />
-                          <span>{property.location}</span>
-                        </div>
-                        <h4 className="font-serif text-lg font-normal text-slate-950 group-hover:text-[#C9A96E] transition-colors">{property.name}</h4>
-                        <p className="text-xs text-gray-500 font-light leading-relaxed line-clamp-2">{property.description}</p>
-                        
-                        <div className="pt-4 border-t border-[#F8F6F2] flex justify-between items-baseline">
-                          <div>
-                            <span className="text-[8px] text-gray-400 block uppercase font-bold tracking-wider">Prices from</span>
-                            <span className="text-sm font-serif font-semibold text-gray-950">{property.price}</span>
-                          </div>
-                          <span className="text-[9px] font-bold tracking-widest text-[#C9A96E] uppercase border-b border-[#C9A96E]/40">ENQUIRE</span>
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                  {[
+                    { tag: "OFF-PLAN · BRANDED", name: "Jumeirah Residences Al Maryah Island", desc: "Branded waterfront residences by Emirates Developments with Jumeirah, near ADGM.", price: "Sample 2BR unit AED 10,291,698", href: "/jumeirah-residences-al-maryah-island", img: "/projects/jumeirah-residences-al-maryah-island/1.jpg", alt: "Jumeirah Residences Al Maryah Island branded tower" },
+                    { tag: "OFF-PLAN · BRANDED", name: "W Residences Al Maryah Island", desc: "The second big branded launch on Al Maryah Island, beside the Galleria, by Taraf.", price: "Price on request", href: "/projects/w-residences-al-maryah-island", img: "/projects/w-residences-al-maryah-island/1.jpg", alt: "W Residences Al Maryah Island branded residences" },
+                    { tag: "READY · RESALE", name: "Al Maryah Vista", desc: "The most accessible way onto Al Maryah Island by Reportage Properties. Completed and ready to move in.", price: "Prices from AED 620,000", href: "/projects/al-maryah-vista", img: "/projects/al-maryah-vista/1.jpg", alt: "Al Maryah Vista completed residential building" },
+                    { tag: "OFF-PLAN", name: "Al Maryah Vista 2", desc: "The follow-up phase for buyers who want Al Maryah at an earlier entry point.", price: "Price on request", href: "/projects/al-maryah-vista-2", img: "/projects/al-maryah-vista-2/1.jpg", alt: "Al Maryah Vista 2 off-plan residences" },
+                  ].map((p) => (
+                    <article key={p.href} className="bg-white border border-[#EAE6DF] shadow-sm hover:shadow-xl transition-shadow duration-500 group flex flex-col">
+                      <a href={p.href} onClick={(e) => { e.preventDefault(); navigate(p.href); }} className="block aspect-[4/3] overflow-hidden">
+                        <img src={p.img} alt={p.alt} loading="lazy" className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500" />
+                      </a>
+                      <div className="p-6 flex flex-col flex-1">
+                        <span className="text-[9px] font-bold tracking-[0.25em] text-[#C9A96E] uppercase">{p.tag}</span>
+                        <h3 className="mt-2 font-serif text-xl font-light text-slate-900 leading-tight">
+                          <a href={p.href} onClick={(e) => { e.preventDefault(); navigate(p.href); }} className="hover:text-[#C9A96E] transition-colors">{p.name}</a>
+                        </h3>
+                        <p className="mt-2 text-xs leading-relaxed text-gray-500 font-light flex-1">{p.desc}</p>
+                        <div className="mt-5 pt-4 border-t border-[#F8F6F2] flex items-baseline justify-between gap-2">
+                          <span className="text-xs font-semibold text-[#1C2B4A]">{p.price}</span>
+                          <a href="/contact" onClick={(e) => { e.preventDefault(); navigate("/contact"); }} className="text-[9px] font-bold tracking-widest text-[#C9A96E] uppercase whitespace-nowrap">Enquire</a>
                         </div>
                       </div>
                     </article>
                   ))}
                 </div>
+                <p className="mt-6 text-center text-xs text-gray-500 font-light">Sample unit prices are specific units from broker sheets, not starting prices. A Seed Residences 1 bedroom sample is AED 2,300,000 with 40% before handover and 60% at handover in March 2031.</p>
               </div>
             </section>
 
-            {/* 5b. EAV comparison module */}
-            <section className="py-20 bg-[#101828]">
+            {/* Comparison table */}
+            <section className="py-20 bg-[#F8F6F2]">
               <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <span className="text-xs font-semibold text-[#C9A96E] tracking-[0.4em] uppercase block mb-2">DEVELOPER AND PURCHASE STATUS</span>
-                <h2 className="font-serif text-3xl sm:text-5xl font-light text-white">Al Maryah Island Developments Compared by Developer and Status</h2>
-                <div className="mt-10 overflow-x-auto">
-                  <table className="w-full min-w-[640px] text-left text-sm">
+                <div className="text-center mb-12 space-y-3">
+                  <span className="text-[#C9A96E] text-xs font-semibold tracking-[0.4em] uppercase block">Buyer Comparison</span>
+                  <h2 className="font-serif text-3xl sm:text-5xl font-light text-[#1A1A1A] tracking-tight">Al Maryah Island Projects at a Glance</h2>
+                  <p className="text-sm text-gray-500 max-w-2xl mx-auto leading-relaxed font-light">One table for the questions every buyer asks first. Verified prices, payment plans and handover dates are added here from broker sheets.</p>
+                </div>
+                <div className="overflow-x-auto bg-white border border-[#EAE6DF] shadow-sm">
+                  <table className="w-full min-w-[760px] text-left text-sm">
                     <thead>
-                      <tr className="text-[10px] font-bold tracking-[0.25em] uppercase text-[#C9A96E]">
-                        <th className="pb-4 pr-4">Project</th>
-                        <th className="pb-4 pr-4">Developer</th>
-                        <th className="pb-4 pr-4">Status</th>
-                        <th className="pb-4">Category</th>
+                      <tr className="bg-[#1C2B4A] text-white">
+                        <th className="p-5 font-serif font-light text-base"></th>
+                        <th className="p-5 font-serif font-light text-base"><a href="/jumeirah-residences-al-maryah-island" onClick={(e) => { e.preventDefault(); navigate("/jumeirah-residences-al-maryah-island"); }} className="hover:text-[#C9A96E]">Jumeirah Residences</a></th>
+                        <th className="p-5 font-serif font-light text-base"><a href="/projects/w-residences-al-maryah-island" onClick={(e) => { e.preventDefault(); navigate("/projects/w-residences-al-maryah-island"); }} className="hover:text-[#C9A96E]">W Residences</a></th>
+                        <th className="p-5 font-serif font-light text-base"><a href="/projects/al-maryah-vista" onClick={(e) => { e.preventDefault(); navigate("/projects/al-maryah-vista"); }} className="hover:text-[#C9A96E]">Al Maryah Vista</a></th>
+                        <th className="p-5 font-serif font-light text-base"><a href="/projects/al-maryah-vista-2" onClick={(e) => { e.preventDefault(); navigate("/projects/al-maryah-vista-2"); }} className="hover:text-[#C9A96E]">Al Maryah Vista 2</a></th>
                       </tr>
                     </thead>
-                    <tbody>
-                      <tr className="border-t border-white/10">
-                        <td className="py-4 pr-4"><a href="/jumeirah-residences-al-maryah-island" onClick={(e) => { e.preventDefault(); navigate("/jumeirah-residences-al-maryah-island"); }} className="font-semibold text-white hover:text-[#C9A96E]">Jumeirah Residences</a></td>
-                        <td className="py-4 pr-4 text-white/80">Emirates Developments</td>
-                        <td className="py-4 pr-4 text-white/80">Off-plan</td>
-                        <td className="py-4 text-white/80">Branded residence</td>
-                      </tr>
-                      <tr className="border-t border-white/10">
-                        <td className="py-4 pr-4"><a href="/projects/w-residences-al-maryah-island" onClick={(e) => { e.preventDefault(); navigate("/projects/w-residences-al-maryah-island"); }} className="font-semibold text-white hover:text-[#C9A96E]">W Residences</a></td>
-                        <td className="py-4 pr-4 text-white/80">Taraf</td>
-                        <td className="py-4 pr-4 text-white/80">Off-plan</td>
-                        <td className="py-4 text-white/80">Branded residence</td>
-                      </tr>
-                      <tr className="border-t border-white/10">
-                        <td className="py-4 pr-4"><a href="/projects/al-maryah-vista" onClick={(e) => { e.preventDefault(); navigate("/projects/al-maryah-vista"); }} className="font-semibold text-white hover:text-[#C9A96E]">Al Maryah Vista</a></td>
-                        <td className="py-4 pr-4 text-white/80">Reportage Properties</td>
-                        <td className="py-4 pr-4 text-white/80">Completed and ready</td>
-                        <td className="py-4 text-white/80">Residential development</td>
-                      </tr>
-                      <tr className="border-t border-white/10">
-                        <td className="py-4 pr-4"><a href="/projects/al-maryah-vista-2" onClick={(e) => { e.preventDefault(); navigate("/projects/al-maryah-vista-2"); }} className="font-semibold text-white hover:text-[#C9A96E]">Al Maryah Vista 2</a></td>
-                        <td className="py-4 pr-4 text-white/80">Reportage Properties</td>
-                        <td className="py-4 pr-4 text-white/80">Off-plan</td>
-                        <td className="py-4 text-white/80">Residential development</td>
-                      </tr>
+                    <tbody className="text-gray-600 font-light">
+                      <tr className="border-b border-[#EAE6DF]"><td className="p-5 text-[10px] font-bold tracking-[0.25em] uppercase text-[#8a7a5c]">Status</td><td className="p-5">Off-plan</td><td className="p-5">Off-plan</td><td className="p-5">Ready</td><td className="p-5">Off-plan</td></tr>
+                      <tr className="border-b border-[#EAE6DF]"><td className="p-5 text-[10px] font-bold tracking-[0.25em] uppercase text-[#8a7a5c]">Developer</td><td className="p-5">Emirates Developments</td><td className="p-5">Taraf</td><td className="p-5">Reportage Properties</td><td className="p-5">Reportage Properties</td></tr>
+                      <tr className="border-b border-[#EAE6DF]"><td className="p-5 text-[10px] font-bold tracking-[0.25em] uppercase text-[#8a7a5c]">Positioning</td><td className="p-5">Branded luxury</td><td className="p-5">Branded lifestyle</td><td className="p-5">Accessible entry</td><td className="p-5">Early entry</td></tr>
+                      <tr className="border-b border-[#EAE6DF]"><td className="p-5 text-[10px] font-bold tracking-[0.25em] uppercase text-[#8a7a5c]">Price</td><td className="p-5">Sample 2BR unit AED 10,291,698</td><td className="p-5">On request</td><td className="p-5">From AED 620,000</td><td className="p-5">On request</td></tr>
+                      <tr><td className="p-5 text-[10px] font-bold tracking-[0.25em] uppercase text-[#8a7a5c]">Best for</td><td className="p-5">Brand and waterfront</td><td className="p-5">Brand and Galleria access</td><td className="p-5">Move in now</td><td className="p-5">Off-plan entry</td></tr>
                     </tbody>
                   </table>
                 </div>
               </div>
             </section>
 
-            {/* 6. Editorial About block */}
-            <section className="py-24 bg-white border-t border-[#EAE6DF]/40">
+            {/* Why AD Residences */}
+            <section className="py-20 bg-white">
               <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-                  <div className="lg:col-span-6 relative">
-                    <div className="aspect-[4/5] sm:aspect-[16/10] lg:aspect-[4/5] bg-gray-50 border border-[#EAE6DF] overflow-hidden">
-                      <img 
-                        src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800&auto=format&fit=crop&q=80" 
-                        alt="Curated elegant Abu Dhabi yacht harbor and luxury pool" 
-                        className="w-full h-full object-cover"
-                        loading="lazy"
-                      />
-                    </div>
+                <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-start">
+                  <div>
+                    <span className="text-[#C9A96E] text-xs font-semibold tracking-[0.4em] uppercase block">Why AD Residences</span>
+                    <h2 className="mt-3 font-serif text-3xl sm:text-5xl font-light text-[#1A1A1A] leading-tight">A considered approach to Abu Dhabi real estate.</h2>
                   </div>
-
-                  <div className="lg:col-span-6 space-y-6">
-                    <div className="w-16 h-1 bg-[#C9A96E]" />
-                    <span className="text-xs font-semibold text-gray-400 uppercase tracking-widest block font-sans">
-                      DISCREET SOVEREIGN INTEL DESK
-                    </span>
-                    <h2 className="font-serif text-3xl sm:text-5xl font-light text-slate-900 leading-tight">
-                      Where Honesty Meets <span className="italic font-normal">Privileged</span> Alignment.
-                    </h2>
-                    <p className="text-xs sm:text-sm text-gray-750 font-light leading-relaxed font-sans">
-                      We are not a simple listings directory. AD Residences acts as a discrete broker intelligence desk specifically engineered to coordinate first-tier off-market allocations for sovereign corporate professionals and international trust funds alike.
-                    </p>
-                    <p className="text-xs sm:text-sm text-gray-750 font-light leading-relaxed font-sans">
-                      By prioritizing direct developer alignments and keeping our margins clean of secondary commissions, we secure pristine golden residency codes, off-plan payment optimizations, and zero-bureaucracy closes.
-                    </p>
-
-                    <div className="pt-4 flex flex-col sm:flex-row items-start sm:items-center gap-4">
-                      <button 
-                        onClick={() => navigate("/about")}
-                        className="group inline-flex items-center space-x-2 text-xs font-bold text-gray-950 tracking-[0.2em] uppercase border-b border-[#C9A96E] pb-1 hover:text-[#C9A96E] transition-colors cursor-pointer"
-                      >
-                        <span>OUR ADVISORY CHARTER</span>
-                        <ArrowRight size={14} className="text-[#C9A96E]" />
-                      </button>
+                  <p className="text-sm sm:text-base text-gray-600 font-light leading-relaxed lg:border-l lg:border-[#EAE6DF] lg:pl-10">AD Residences connects private clients and global investors with curated Abu Dhabi opportunities. Our advisory brings your objectives, market context and property requirements into one conversation.</p>
+                </div>
+                <div className="mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
+                  {[
+                    ["Private Advisory", "Focused on Your Objectives", "Guidance shaped around your investment, relocation or ownership requirements."],
+                    ["Curated Opportunities", "Quality Over Quantity", "23 considered residences and off-plan opportunities, not a directory of everything."],
+                    ["Market Intelligence", "Informed Decisions", "Research and location context to help you assess your options with real numbers."],
+                    ["Beyond Acquisition", "A Long-Term Relationship", "Discuss your needs through acquisition and the next stages of ownership."],
+                  ].map(([tag, title, body]) => (
+                    <div key={title} className="border-l border-[#EAE6DF] pl-6">
+                      <span className="text-[9px] font-bold tracking-[0.25em] text-[#C9A96E] uppercase">{tag}</span>
+                      <h3 className="mt-2 font-serif text-2xl font-light text-slate-900">{title}</h3>
+                      <p className="mt-2 text-xs leading-relaxed text-gray-500 font-light">{body}</p>
                     </div>
-                  </div>
+                  ))}
                 </div>
               </div>
             </section>
 
-            {/* 7. Carousel client quotes */}
-            <section className="bg-[#F8F6F2]/50 py-16 border-t border-b border-[#EAE6DF]">
-              <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center space-y-6">
-                <div className="inline-flex p-2 rounded-none bg-white border border-[#EAE6DF] text-[#C9A96E]">
-                  <Award size={20} />
+            {/* Five areas */}
+            <section className="py-20 bg-white border-t border-[#EAE6DF]">
+              <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div className="text-center mb-12 space-y-3">
+                  <span className="text-[#C9A96E] text-xs font-semibold tracking-[0.4em] uppercase block">Area Guides</span>
+                  <h2 className="font-serif text-3xl sm:text-5xl font-light text-[#1A1A1A] tracking-tight">Abu Dhabi&apos;s Island Communities</h2>
+                  <p className="text-sm text-gray-500 max-w-2xl mx-auto leading-relaxed font-light">Start with the island, then the project. Every area below has live inventory in our portfolio.</p>
                 </div>
-                <blockquote className="font-serif text-lg sm:text-2xl font-light text-slate-850 italic leading-relaxed">
-                  "The transparency and off-market priorities secured for our sovereign wealth relocation was exemplary. We bypassed land registry blocks and closed Jumeirah Residences floor buys in 48 hours."
-                </blockquote>
-                <div className="space-y-0.5">
-                  <cite className="not-italic text-[10px] font-bold tracking-widest uppercase text-slate-900 font-sans block">Sovereign Asset Trustee</cite>
-                  <span className="text-[9px] text-[#C9A96E] uppercase tracking-wider block font-sans">GENEVA, SWITZERLAND</span>
+                <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-5">
+                  {[
+                    { name: "Al Reem Island", count: "13 projects", href: "/al-reem-island-apartments-abu-dhabi", img: "/projects/reem-hills/1.jpg" },
+                    { name: "Al Maryah Island", count: "4 projects", href: "/al-maryah-island-real-estate", img: "/projects/jumeirah-residences-al-maryah-island/2.jpg" },
+                    { name: "Saadiyat Island", count: "3 projects", href: "/saadiyat-island-property-guide", img: "/projects/mandarin-oriental-residences-saadiyat-island/1.jpg" },
+                    { name: "Yas Island", count: "2 projects", href: "/yas-island-real-estate", img: "/projects/stellar-by-elie-saab-yas-island/1.jpg" },
+                    { name: "Al Raha", count: "1 project", href: "/projects", img: "/projects/hilton-residences-al-raha/1.jpg" },
+                  ].map((a) => (
+                    <a key={a.name} href={a.href} onClick={(e) => { e.preventDefault(); navigate(a.href); }} className="relative block h-56 overflow-hidden group">
+                      <img src={a.img} alt={`${a.name} Abu Dhabi residences`} className="absolute inset-0 w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500" />
+                      <div className="absolute inset-x-0 bottom-0 p-5 bg-gradient-to-t from-[#061430]/90 to-transparent text-white">
+                        <h3 className="font-serif text-2xl font-light">{a.name}</h3>
+                        <p className="mt-1 text-[10px] font-bold tracking-[0.25em] uppercase text-[#C9A96E]">{a.count}</p>
+                      </div>
+                    </a>
+                  ))}
                 </div>
               </div>
             </section>
@@ -1116,9 +968,114 @@ export default function App() {
                   <div className="md:col-span-8">
                     <span className="text-xs font-semibold text-[#C9A96E] tracking-[0.4em] uppercase block mb-2">FOUNDER AND LEAD ADVISER</span>
                     <h2 className="font-serif text-3xl sm:text-5xl font-light text-slate-900">The Adviser Behind AD Residences</h2>
-                    <p className="mt-6 max-w-2xl text-base leading-relaxed text-slate-700">AD Residences is led by founder and lead adviser Pranav Chaudhary. Based in Abu Dhabi, Pranav focuses on selected residential developments across Abu Dhabi, with particular attention to Al Maryah Island and the ADGM area. The advisory helps buyers review project information and identify properties suited to their stated requirements.</p>
+                    <p className="mt-6 max-w-2xl text-base leading-relaxed text-slate-700">AD Residences is led by founder and lead adviser Pranav Chaudhary. Pranav is a Dubai RERA-registered broker with Livrichy Real Estate Brokerage L.L.C (Branch), working from Tamouh Tower, Al Reem Island, Abu Dhabi. He focuses on selected residential developments across Abu Dhabi, with particular attention to Al Maryah Island and the ADGM area. Ex-JPMC TCIO, Manhattan · Featured on AGBI.</p>
                     <a href="/about" onClick={(e) => { e.preventDefault(); navigate("/about"); }} className="mt-6 inline-block text-xs font-bold tracking-widest uppercase text-[#1C2B4A] hover:text-[#C9A96E] border-b border-[#C9A96E] pb-0.5">Meet Pranav and learn about AD Residences</a>
                   </div>
+                </div>
+              </div>
+            </section>
+
+            {/* Investment intelligence */}
+            <section className="py-20 bg-white border-t border-[#EAE6DF]">
+              <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-4">
+                  <div>
+                    <h2 className="font-serif text-3xl sm:text-5xl font-light text-[#1A1A1A]">Investment Intelligence</h2>
+                    <p className="mt-3 text-sm text-gray-500 font-light max-w-2xl leading-relaxed">Perspectives on Abu Dhabi real estate markets, investment opportunities and long-term value, with sources and dates on every report.</p>
+                  </div>
+                  <a href="/blog" onClick={(e) => { e.preventDefault(); navigate("/blog"); }} className="text-xs font-bold tracking-widest uppercase text-[#1C2B4A] hover:text-[#C9A96E] whitespace-nowrap">Explore all insights</a>
+                </div>
+                <div className="mt-12 grid grid-cols-1 md:grid-cols-3 gap-8">
+                  {[
+                    { tag: "Market Intelligence", title: "Market Reports", body: "Read sourced market analysis and updates on Abu Dhabi prices, launches and demand.", href: "/abu-dhabi-property-market-2026", cta: "Explore market reports", img: "/projects/al-maryah-vista/2.jpg" },
+                    { tag: "Area Intelligence", title: "Areas", body: "Understand the location behind an opportunity, island by island, community by community.", href: "/best-investment-areas-abu-dhabi-2026", cta: "Explore areas", img: "/projects/reem-hills/2.jpg" },
+                    { tag: "Investment Strategy", title: "Compare", body: "Consider relevant alternatives side by side: prices, payment plans, yields and handover dates.", href: "/projects", cta: "Explore compare", img: "/projects/jumeirah-residences-al-maryah-island/3.jpg" },
+                  ].map((c) => (
+                    <article key={c.title}>
+                      <a href={c.href} onClick={(e) => { e.preventDefault(); navigate(c.href); }} className="block aspect-[4/3] overflow-hidden">
+                        <img src={c.img} alt={c.title} className="w-full h-full object-cover" />
+                      </a>
+                      <span className="mt-5 block text-[9px] font-bold tracking-[0.25em] text-[#C9A96E] uppercase">{c.tag}</span>
+                      <h3 className="mt-2 font-serif text-3xl font-light text-slate-900">{c.title}</h3>
+                      <p className="mt-2 text-sm text-gray-500 font-light leading-relaxed">{c.body}</p>
+                      <a href={c.href} onClick={(e) => { e.preventDefault(); navigate(c.href); }} className="mt-4 inline-block text-[10px] font-bold tracking-widest uppercase text-[#1C2B4A] hover:text-[#C9A96E]">{c.cta}</a>
+                    </article>
+                  ))}
+                </div>
+              </div>
+            </section>
+
+            {/* Client reviews */}
+            <section className="py-20 bg-white border-t border-[#EAE6DF]">
+              <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div className="text-center mb-12 space-y-3">
+                  <span className="text-[#C9A96E] text-xs font-semibold tracking-[0.4em] uppercase block">Client Reviews</span>
+                  <h2 className="font-serif text-3xl sm:text-5xl font-light text-[#1A1A1A] tracking-tight">What Clients Say About Pranav</h2>
+                  <p className="text-sm text-gray-500 max-w-2xl mx-auto leading-relaxed font-light">Five-star Google reviews from buyers Pranav has advised. Reviewer names to be added from the original Google reviews.</p>
+                </div>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-7 max-w-5xl mx-auto">
+                  <figure className="bg-[#F8F6F2] border-t-[3px] border-[#C9A96E] p-8 sm:p-10">
+                    <div className="text-[#e8a33d] tracking-[0.3em]" aria-label="Five star review">★★★★★</div>
+                    <blockquote className="mt-4 font-serif text-xl font-light leading-relaxed text-[#1C2B4A]">&ldquo;Pranav was exceptional to deal with. He helped me purchase a property on Al Marjan Island and was very professional and patient with me throughout the process and continues to be. I can&apos;t recommend highly enough!&rdquo;</blockquote>
+                    <figcaption className="mt-5 text-xs text-gray-500"><span className="border border-dashed border-[#C9A96E] bg-[#f3ead8] px-2 py-0.5 text-[#8a6d3b]">[ Reviewer name ]</span> · Google review</figcaption>
+                  </figure>
+                  <figure className="bg-[#F8F6F2] border-t-[3px] border-[#C9A96E] p-8 sm:p-10">
+                    <div className="text-[#e8a33d] tracking-[0.3em]" aria-label="Five star review">★★★★★</div>
+                    <blockquote className="mt-4 font-serif text-xl font-light leading-relaxed text-[#1C2B4A]">&ldquo;We have been in touch with Pranav for some market research for the last few months. While we haven&apos;t been able to make the purchase decision yet, he did a thorough job of patiently understanding our requirements and suggested appropriate projects accordingly. Would strongly recommend him.&rdquo;</blockquote>
+                    <figcaption className="mt-5 text-xs text-gray-500"><span className="border border-dashed border-[#C9A96E] bg-[#f3ead8] px-2 py-0.5 text-[#8a6d3b]">[ Reviewer name ]</span> · Google review</figcaption>
+                  </figure>
+                </div>
+              </div>
+            </section>
+
+            {/* FAQ */}
+            <section className="py-20 bg-white border-t border-[#EAE6DF]">
+              <div className="max-w-4xl mx-auto px-4 sm:px-6">
+                <div className="text-center mb-10 space-y-3">
+                  <span className="text-[#C9A96E] text-xs font-semibold tracking-[0.4em] uppercase block">Frequently Asked Questions</span>
+                  <h2 className="font-serif text-3xl sm:text-5xl font-light text-[#1A1A1A] tracking-tight">Buying in Abu Dhabi, Answered</h2>
+                  <p className="text-sm text-gray-500 font-light">Foreign ownership, the Golden Visa, fees and taxes, the essentials buyers ask most.</p>
+                </div>
+                <div>
+                  {[
+                    ["Can foreigners buy property in Abu Dhabi?", "Yes, in designated investment zones such as Al Maryah Island, Al Reem Island, Saadiyat Island and Yas Island, subject to the ownership type for the area and project."],
+                    ["Which areas in Abu Dhabi can foreigners own freehold property?", "Designated freehold investment zones include Al Maryah Island, Al Reem Island, Saadiyat Island, Yas Island and Al Raha. Confirm the title type on the specific project before reserving."],
+                    ["What is the difference between freehold, usufruct and musataha?", "Freehold is full ownership. Usufruct and musataha are long-term rights to use and benefit from property, commonly up to 99 years, without owning the land outright."],
+                    ["Does buying property in Abu Dhabi qualify me for a Golden Visa?", "A property investment of AED 2 million or more can qualify for the UAE Golden Visa, subject to current government rules and approval."],
+                    ["How long is the property Golden Visa valid, and who does it cover?", "The property Golden Visa is typically valid for 10 years and can cover the investor's spouse and children, subject to current rules."],
+                  ].map(([q, a]) => (
+                    <details key={q} className="border-b border-[#EAE6DF] py-5 group">
+                      <summary className="flex items-center justify-between gap-4 cursor-pointer list-none font-serif text-lg sm:text-xl font-light text-[#1C2B4A]">{q}<span className="text-[#C9A96E] text-2xl leading-none">+</span></summary>
+                      <p className="mt-3 text-sm text-gray-600 font-light leading-relaxed">{a}</p>
+                    </details>
+                  ))}
+                </div>
+                <p className="mt-8 text-center text-sm text-gray-500 font-light">More detail in our <a href="/faq" onClick={(e) => { e.preventDefault(); navigate("/faq"); }} className="font-semibold text-[#1C2B4A] hover:text-[#C9A96E]">FAQ center</a> and <a href="/golden-visa-abu-dhabi" onClick={(e) => { e.preventDefault(); navigate("/golden-visa-abu-dhabi"); }} className="font-semibold text-[#1C2B4A] hover:text-[#C9A96E]">Golden Visa guide</a>.</p>
+              </div>
+            </section>
+
+            {/* Five questions method */}
+            <section className="py-20 bg-[#1C2B4A] text-white">
+              <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-4">
+                  <h2 className="font-serif text-3xl sm:text-5xl font-light">Five Questions Before Any Capital Moves</h2>
+                  <a href="tel:+971554226593" className="text-xs font-bold tracking-widest uppercase text-[#C9A96E] hover:text-white whitespace-nowrap">Speak to an advisor</a>
+                </div>
+                <p className="mt-5 text-sm sm:text-base text-white/80 font-light leading-relaxed max-w-3xl">We do not sell property. We advise on your goals and requirements, with the analysis, value, risks and exit explained before you sign. Sometimes the honest answer is &ldquo;not this one&rdquo;.</p>
+                <div className="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-8">
+                  {[
+                    ["01", "Objective", "What the capital must do: income, growth, a home or a Golden Visa, and your exit."],
+                    ["02", "Data", "Registered transactions, price per sq ft and launch-to-resale history. The record, not the brochure."],
+                    ["03", "Comparison", "Like for like against every comparable launch and nearly-new resale, by unit type."],
+                    ["04", "Risk & Exit", "Developer record, payment plan, supply at handover and who buys from you later."],
+                    ["05", "Recommendation", "A clear written view, including when to wait or walk away."],
+                  ].map(([n, title, body]) => (
+                    <div key={n} className="border-t border-[#C9A96E]/60 pt-6">
+                      <span className="font-serif text-[#C9A96E]">{n}</span>
+                      <h3 className="mt-2 font-serif text-2xl font-light">{title}</h3>
+                      <p className="mt-2 text-xs leading-relaxed text-white/75 font-light">{body}</p>
+                    </div>
+                  ))}
                 </div>
               </div>
             </section>
@@ -1130,7 +1087,7 @@ export default function App() {
                   <span className="text-[#C9A96E] text-xs font-semibold tracking-[0.4em] uppercase block">SECURE AN ACCREDITED VISUAL BRIEF</span>
                   <h3 className="font-serif text-2xl sm:text-4xl font-light text-slate-900">Request a Private Consultation</h3>
                   <p className="text-xs text-gray-400 font-light uppercase tracking-widest font-sans">
-                    Our registered advisory desk will package custom PDF details and dispatch options in under 24 hours.
+                    Our advisory desk will package custom PDF details and dispatch options in under 24 hours.
                   </p>
                 </div>
 
@@ -1267,7 +1224,7 @@ export default function App() {
                       </div>
                       <h4 className="font-serif text-2xl font-light text-slate-900">Advisory Briefing Reserved</h4>
                       <p className="text-xs text-gray-500 max-w-md mx-auto leading-relaxed font-light">
-                        Thank you. Your parameters have been matched. Let our registered Al Maryah headquarters dispatch specialized floor plans and Golden Visa guides to <span className="font-semibold text-gray-800">{generalFormData.email}</span>.
+                        Thank you. Your parameters have been matched. Our advisory desk will dispatch specialized floor plans and Golden Visa guides to <span className="font-semibold text-gray-800">{generalFormData.email}</span>.
                       </p>
                       <button 
                         onClick={handleResetGeneralForm}
@@ -1407,7 +1364,7 @@ export default function App() {
                 Premium real estate advisory specializing in curated, high-yield off-plan and ready properties across Abu Dhabi's elite designated freehold investment zones.
               </p>
               <p className="text-[9px] text-[#C9A96E] tracking-widest uppercase font-mono font-bold pt-2">
-                Licensed Real Estate Advisory AE
+                Abu Dhabi Property Advisory · Dubai RERA-Registered Broker
               </p>
             </div>
 
@@ -1462,7 +1419,7 @@ export default function App() {
             <div className="md:col-span-3 space-y-4">
               <span className="text-[10px] font-bold text-[#C9A96E] uppercase tracking-widest block">Address</span>
               <div className="text-xs text-gray-300 font-light space-y-2">
-                <p>Tamouh Tower, Al Reem Island, Floor 7</p>
+                <p>Tamouh Tower, Al Reem Island (working office)</p>
                 <p>Abu Dhabi, United Arab Emirates</p>
                 <p>PO BOX 38761</p>
                 <p><a href="tel:+971554226593" className="hover:text-[#C9A96E]">+971 55 422 6593</a></p>

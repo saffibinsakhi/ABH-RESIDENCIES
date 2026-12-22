@@ -45,6 +45,27 @@ async function main() {
   const browser = await chromium.launch();
   const page = await browser.newPage();
 
+  // Never download media while snapshotting. The homepage hero is an
+  // autoplaying loop video; once the homepage snapshot overwrites
+  // dist/index.html, every later route's SPA fallback shell contains that
+  // <video> element too, so the browser starts streaming the MP4 on all
+  // 261 routes and `networkidle` below never settles (each route then
+  // burns its full 30s timeout and the build times out). Aborting media
+  // requests keeps the <video> element and its poster in the prerendered
+  // HTML exactly as authored; only the bytes are skipped, which no
+  // crawler snapshot needs.
+  await page.route("**/*", (route) => {
+    const request = route.request();
+    const { pathname } = new URL(request.url());
+    if (
+      request.resourceType() === "media" ||
+      /\.(mp4|webm|mov|m4v)$/i.test(pathname)
+    ) {
+      return route.abort();
+    }
+    return route.continue();
+  });
+
   const homeMeta = { title: "", jsonLdCount: 0 };
   const issues: string[] = [];
   let ok = 0;

@@ -173,11 +173,28 @@ export default function HomepageMockup({ onNavigate }: Props) {
       {/* Hero */}
       <section className="relative overflow-hidden" style={{ background: NAVY }}>
         <img
-          src="/projects/jumeirah-residences-al-maryah-island/1.jpg"
+          src="/hero-poster.jpg"
           alt="Branded residences on Al Maryah Island, Abu Dhabi waterfront"
-          className="absolute inset-0 h-full w-full object-cover"
+          className="absolute inset-0 hidden h-full w-full object-cover motion-reduce:block"
         />
-        <div className="absolute inset-0" style={{ background: "linear-gradient(rgba(6,20,48,.55),rgba(6,20,48,.68))" }} />
+        <video
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="metadata"
+          poster="/hero-poster.jpg"
+          src="/hero-loop.mp4"
+          aria-hidden="true"
+          className="absolute inset-0 h-full w-full object-cover motion-reduce:hidden"
+        />
+        <div
+          className="absolute inset-0"
+          style={{
+            background:
+              "linear-gradient(90deg, rgba(6,20,48,.74) 0%, rgba(6,20,48,.5) 55%, rgba(6,20,48,.62) 100%), linear-gradient(rgba(6,20,48,.35), rgba(6,20,48,.55))",
+          }}
+        />
         <div className="relative mx-auto max-w-5xl px-6 pt-40 pb-32 text-center text-white">
           <Kicker light>Abu Dhabi Property Advisory</Kicker>
           <h1 className="font-serif font-normal text-4xl sm:text-5xl lg:text-[58px] leading-[1.12] mt-6">
